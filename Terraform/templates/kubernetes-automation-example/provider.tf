@@ -5,19 +5,19 @@ terraform {
     required_providers {
         civo = {
             source = "civo/civo"
-            version = "~> 1.0.13"
+            version = "~> 1.3.0"
         }
         helm = {
             source = "hashicorp/helm"
-            version = "2.8.0"
+            version = "2.17.0"
         }
         kubernetes = {
             source = "hashicorp/kubernetes"
-            version = "2.17.0"     
+            version = "2.38.0"     
         }
         kubectl = {
             source = "gavinbunney/kubectl"
-            version = "1.14.0"
+            version = "1.19.0"
         }
         cloudflare = {
             source = "cloudflare/cloudflare"
