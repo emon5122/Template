@@ -1,4 +1,4 @@
-FROM ubuntu:22.04
+FROM ubuntu:25.10
 
 WORKDIR /Dev
 COPY ./Dockerfiles/Workstation/init.sh /Dev
